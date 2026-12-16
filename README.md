@@ -35,8 +35,8 @@ php artisan serve
 
 | Indicador | Valor |
 |---|---|
-| Commits totales | 8 |
-| Issues/PRs fusionados | 2/2 issues · 3/3 PRs |
+| Commits totales | 11 |
+| Issues/PRs fusionados | 3/3 issues · 4/4 PRs |
 | Cobertura de pruebas | 0 % |
 | Última actualización | 2026-12-16 |
 
