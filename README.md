@@ -1,6 +1,10 @@
 # Mi proyecto Laravel
 
-**Materia**: Lenguajes de Programación | **Periodo**: 2026-2 | **Estado**: Completado
+Área/Categoría: Lenguajes de Programación | Periodo: 2026-2 | Estado: Completado
+
+## Equipo de trabajo
+
+- [Jeremy Llerena](https://github.com/AlexGamerylo)
 
 ## Capturas / Demo
 
@@ -31,14 +35,14 @@ php artisan serve
 
 | Indicador | Valor |
 |---|---|
-| Commits totales | 3 |
-| Issues/PRs fusionados | 1/1 |
+| Commits totales | 5 |
+| Issues/PRs fusionados | 1/1 issues · 2/2 PRs |
 | Cobertura de pruebas | 0 % |
-| Última actualización | 2026-12-10 |
+| Última actualización | 2026-12-16 |
 
-## Reflexión y Aprendizajes
+## Retrospectiva y Aprendizajes
 
-- Habilidades desarrolladas: instalar Laravel con Composer y conectarlo a MySQL.
-- Qué funcionó bien: usar XAMPP como entorno local para PHP y la base de datos.
-- Qué se podría mejorar: es solo la base del proyecto; las funciones se desarrollaron después en EjemploSeg.
-- Conceptos clave aplicados de la materia: gestor de dependencias, configuración por entorno (`.env`) y migraciones.
+- **Habilidades desarrolladas:** instalar Laravel con Composer y conectarlo a MySQL.
+- **Qué funcionó bien:** usar XAMPP como entorno local para PHP y la base de datos.
+- **Qué se podría mejorar:** es solo la base del proyecto; las funciones se desarrollaron después en EjemploSeg.
+- **Conceptos técnicos clave aplicados:** gestor de dependencias, configuración por entorno (`.env`) y migraciones.
